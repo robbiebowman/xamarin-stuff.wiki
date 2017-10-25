@@ -8,5 +8,4 @@ Find:
 
 Replace:
 
-    private $1 _$2;\n        public $1 $2\n        {\n            get => _$2;\n            set => SetProperty(ref _$2, value);\n       
- }
+    private $1 _$2;\n        public $1 $2\n        {\n            get => _$2;\n            set => SetProperty(ref _$2, value);\n       }
