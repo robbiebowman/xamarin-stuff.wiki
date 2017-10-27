@@ -1,0 +1,2 @@
+#iOS Specific
+* HttpClient's seem to never get garbage collected. Avoid declarations of new HttpClients outside service constructors. CERTAINLY never put them in methods that could be called hundreds of times (e.g. MyService.GetAsync())
